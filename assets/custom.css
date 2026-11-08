@@ -1,0 +1,4 @@
+/* The native minimal preset leaves a tinted background on text-only banners. */
+.article.banner:not([style*="--bg-url"]) {
+  background: transparent;
+}
